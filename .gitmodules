@@ -1,0 +1,24 @@
+[submodule "pack/plugins/start/seoul256.vim"]
+	path = pack/plugins/start/seoul256.vim
+	url = git@github.com:junegunn/seoul256.vim
+[submodule "pack/plugins/start/sus.vim"]
+	path = pack/plugins/start/sus.vim
+	url = git@github.com:papeg/sus.vim
+[submodule "pack/plugins/start/plenary.nvim"]
+	path = pack/plugins/start/plenary.nvim
+	url = git@github.com:nvim-lua/plenary.nvim
+[submodule "pack/plugins/start/dressing.nvim"]
+	path = pack/plugins/start/dressing.nvim
+	url = git@github.com:stevearc/dressing.nvim
+[submodule "pack/plugins/start/flutter-tools.nvim"]
+	path = pack/plugins/start/flutter-tools.nvim
+	url = git@github.com:nvim-flutter/flutter-tools.nvim
+[submodule "pack/plugins/start/nvim-web-devicons"]
+	path = pack/plugins/start/nvim-web-devicons
+	url = git@github.com:nvim-tree/nvim-web-devicons
+[submodule "pack/plugins/start/nvim-tree.lua"]
+	path = pack/plugins/start/nvim-tree.lua
+	url = git@github.com:nvim-tree/nvim-tree.lua
+[submodule "pack/plugins/start/nvim-lspconfig"]
+	path = pack/plugins/start/nvim-lspconfig
+	url = git@github.com:neovim/nvim-lspconfig
